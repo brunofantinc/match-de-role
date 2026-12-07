@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "movies": [
     {
       "id": 1003596,
@@ -8,6 +8,62 @@
       "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
       "year": "2026",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes."
+    },
+    {
+      "id": 1400940,
+      "title": "Cara-de-Barro",
+      "type": "movie",
+      "poster": "/tJMx3FDnGvjezfvEKEPHKLTJ8fK.jpg",
+      "year": "2026",
+      "overview": "A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, explorando a perda da identidade e da humanidade, o amor corrosivo e o lado sombrio da ambição científica."
+    },
+    {
+      "id": 1170608,
+      "title": "Duna: Parte Três",
+      "type": "movie",
+      "poster": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
+      "year": "2026",
+      "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever."
+    },
+    {
+      "id": 1368337,
+      "title": "A Odisseia",
+      "type": "movie",
+      "poster": "/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
+      "year": "2026",
+      "overview": "Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino."
+    },
+    {
+      "id": 1137888,
+      "title": "Missão Resgate de Natal",
+      "type": "movie",
+      "poster": "/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+      "year": "2026",
+      "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro."
+    },
+    {
+      "id": 791523,
+      "title": "O Bosque Selvagem",
+      "type": "movie",
+      "poster": "/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
+      "year": "2026",
+      "overview": "A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão caçula é sequestrado por um bando de corvos. Acompanhada por seu colega de classe desajeitado, mas leal, Curtis Mehlberg, Prue navega por um mundo habitado por animais falantes, bandidos e figuras poderosas movidas pela dor e pela ambição. À medida que a dupla é arrastada para um conflito que ameaça o equilíbrio da própria floresta, Prue precisa descobrir uma força e uma crença que jamais soube que possuía."
+    },
+    {
+      "id": 969681,
+      "title": "Homem-Aranha: Um Novo Dia",
+      "type": "movie",
+      "poster": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+      "year": "2026",
+      "overview": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar."
+    },
+    {
+      "id": 1379537,
+      "title": "A Galerista",
+      "type": "movie",
+      "poster": "/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg",
+      "year": "2026",
+      "overview": "Desesperada para salvar a carreira, a oportunista dona de uma galeria faz um cadáver passar por arte na Art Basel Miami, atraindo a atenção de influencers e da polícia."
     },
     {
       "id": 1255833,
@@ -26,68 +82,12 @@
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário."
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
+      "id": 1422041,
+      "title": "A Bola Preta",
       "type": "movie",
-      "poster": "/6gWmrC2GyDbUM1ET5EBg9lxBi7S.jpg",
+      "poster": "/kTI5tOaiirNjusWIagVhIeiXuw3.jpg",
       "year": "2026",
-      "overview": "Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!"
-    },
-    {
-      "id": 1400940,
-      "title": "Cara-de-Barro",
-      "type": "movie",
-      "poster": "/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "year": "2026",
-      "overview": "A ascensão meteórica de Matt Hagen de garoto das ruas de Gotham a astro de Hollywood é tragicamente interrompida quando as ações de um chefão do crime local o deixam terrivelmente desfigurado. Abandonado por sua equipe e sem nada, Matt busca um tratamento de ponta que, milagrosamente, o devolve à sua antiga forma... mas que também afeta, de maneira inesperada, sua percepção da realidade, lançando-o em uma espiral destrutiva de obsessão e vingança."
-    },
-    {
-      "id": 1170608,
-      "title": "Duna: Parte Três",
-      "type": "movie",
-      "poster": "/8WBjwT8TBCt5PCFHjmBeb1St8BS.jpg",
-      "year": "2026",
-      "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever."
-    },
-    {
-      "id": 969681,
-      "title": "Homem-Aranha: Um Novo Dia",
-      "type": "movie",
-      "poster": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
-      "year": "2026",
-      "overview": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar."
-    },
-    {
-      "id": 1368337,
-      "title": "A Odisseia",
-      "type": "movie",
-      "poster": "/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
-      "year": "2026",
-      "overview": "Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino."
-    },
-    {
-      "id": 1538497,
-      "title": "Enfeitiçadas: Bem-vindos a Hexe",
-      "type": "movie",
-      "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-      "year": "2026",
-      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto."
-    },
-    {
-      "id": 1458300,
-      "title": "The Mosquito Bowl",
-      "type": "movie",
-      "poster": "/zTCY09GmAd3ZtIIiOTs2sqfVoLG.jpg",
-      "year": "2026",
-      "overview": "Depois de Pearl Harbor, quatro astros do futebol americano universitário se alistam nos fuzileiros navais e descobrem o poder da amizade e o preço da guerra."
-    },
-    {
-      "id": 1480665,
-      "title": "Quasímodo: A Alma de Paris",
-      "type": "movie",
-      "poster": "/gs5gsFA8FN9Oxur6utsCwjVDh78.jpg",
-      "year": "2026",
-      "overview": "Enquanto a cólera ameaça devastar a cidade de Paris em 1830, um corcunda é caçado para experimentos médicos e fica dividido entre o caos político e um amor impossível."
+      "overview": "As histórias de três homens cujas vidas estão intimamente ligadas pelo desejo, pela dor e pela herança, ao longo de três épocas diferentes: 1932, 1937 e 2017."
     },
     {
       "id": 1765072,
@@ -98,44 +98,20 @@
       "overview": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada passo seu. O que começa como um retrato íntimo de uma criminosa enigmática se transforma em uma jornada alucinante de três anos rumo ao abismo."
     },
     {
-      "id": 1280115,
-      "title": "O Pequeno Guerreiro",
+      "id": 1153576,
+      "title": "Street Fighter",
       "type": "movie",
-      "poster": "/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
+      "poster": "/6gWmrC2GyDbUM1ET5EBg9lxBi7S.jpg",
       "year": "2026",
-      "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio."
+      "overview": "Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!"
     },
     {
-      "id": 1281331,
-      "title": "O Outro Lado das Redes",
+      "id": 1402181,
+      "title": "Scene",
       "type": "movie",
-      "poster": "/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg",
+      "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "year": "2026",
-      "overview": "Frances Haugen, uma jovem engenheira do Facebook, conta com a ajuda de Jeff Horwitz, repórter do The Wall Street Journal, para embarcar em uma jornada arriscada que acaba revelando alguns dos segredos mais bem guardados da rede social."
-    },
-    {
-      "id": 1195803,
-      "title": "A Pescadora Solitária",
-      "type": "movie",
-      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "year": "2026",
-      "overview": "Uma pescadora condenada ao ostracismo contrata o fabricante de cestos local de criar um marido para ela, mas quando sua criação de vime se mostra inesperadamente extraordinária, a presença dele desperta ciúmes e agitação que ameaçam sua pacata vila."
-    },
-    {
-      "id": 1595124,
-      "title": "Tipo Irmãs",
-      "type": "movie",
-      "poster": "/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg",
-      "year": "2026",
-      "overview": "Nesta comédia de ação diferente e encantadora, Lilith, a meia-irmã \"malvada\" da Cinderela, rouba a varinha da Fada Madrinha e vira do avesso a clássica história."
-    },
-    {
-      "id": 1400336,
-      "title": "Entrando Numa Grande Fria",
-      "type": "movie",
-      "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
-      "year": "2026",
-      "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele."
+      "overview": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível."
     },
     {
       "id": 1078446,
@@ -146,46 +122,78 @@
       "overview": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento."
     },
     {
-      "id": 1611767,
-      "title": "Correndo para o Natal",
+      "id": 858035,
+      "title": "Klara e o Sol",
       "type": "movie",
-      "poster": "/38xHqU2bKbsXs0KD8bXtrDFpc8n.jpg",
+      "poster": "/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg",
       "year": "2026",
-      "overview": "Os editores rivais Ryan Mitchell e Hannah Hendricks não podem voar por causa de uma tempestade e são obrigados a dividir um carro alugado para chegar em Nova York, onde uma reunião pode salvar suas carreiras. À medida que imprevistos na estrada e paradas em cidadezinhas acontecem, o espírito natalino vai transformando a rivalidade entre eles em algo inesperado."
+      "overview": "Klara é uma Amiga Artificial que deseja apenas encontrar o lar perfeito. Quando conhece Josie, ambas imediatamente percebem uma espécie de alma gêmea uma na outra. Josie tem uma relação conturbada com a mãe e ambas sofreram grandes perdas, mas a inocência e a lealdade inabalável de Klara começam a curar a família e a trazer luz ao mundo complicado de Josie."
     },
     {
-      "id": 1381071,
-      "title": "Godzilla Minus Zero",
+      "id": 1538497,
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
       "type": "movie",
-      "poster": "/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
+      "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
       "year": "2026",
-      "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante."
+      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto."
+    },
+    {
+      "id": 911916,
+      "title": "Homem-Aranha: Além do Aranhaverso",
+      "type": "movie",
+      "poster": "/y4q9nknOlOd9e9rgf0tSKCi7rvl.jpg",
+      "year": "2026",
+      "overview": "Perseguido pela Sociedade Aranha de Miguel O'Hara e traído por seus amigos, Miles se vê nos cantos mais sombrios do Aranhaverso, em busca de um caminho de volta para casa. Sabendo que sua família não apenas foi desestruturada, mas também colocada em perigo por causa de sua missão, Miles precisa correr contra o tempo e viajar pelos lugares mais selvagens do espaço e do tempo para lutar por tudo aquilo que mais ama e reunir novamente as pessoas que são mais importantes para ele."
+    },
+    {
+      "id": 1058424,
+      "title": "Hope: O Primeiro Impacto",
+      "type": "movie",
+      "poster": "/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg",
+      "year": "2026",
+      "overview": "A polícia investiga a presença de uma criatura misteriosa que vem causando tumulto na remota vila de Hope Harbor. Ao seguir os rastros do animal, um grupo de caçadores acaba se tornando sua presa involuntária, dando início a um conflito que se transforma em uma tragédia de proporções cósmicas."
+    },
+    {
+      "id": 1339713,
+      "title": "Obsessão",
+      "type": "movie",
+      "poster": "/k8o9SAPxgSxmMCVhEdwSx3ctmd9.jpg",
+      "year": "2026",
+      "overview": "Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre que a consequência é sinistra."
     }
   ],
   "tv": [
     {
+      "id": 64840,
+      "title": "Signal",
+      "type": "tv",
+      "poster": "/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
+      "year": "2016",
+      "overview": "Detetives do presente e um detetive do passado se comunicam através de walkie-talkie para resolver um caso não solucionado há muito tempo."
+    },
+    {
+      "id": 258862,
+      "title": "Joia Sagrada",
+      "type": "tv",
+      "poster": "/bDQVBOWSUUXcweSQhCPmWM97xtB.jpg",
+      "year": "2026",
+      "overview": "Em 1258, com a derrota iminente após quase 30 anos de guerra contra os mongóis, o imperador de Goryeo ordena o resgate da Jóia Sagrada de Avalokitesvara. Uma unidade Yabyeolcho deixa Gangdo em busca dessa última esperança e atravessa terras devastadas e montanhas, fugindo das forças mongóis. Ao chegar ao continente, encontram Goryeo devastada e são perseguidos pela unidade mais letal de mongóis."
+    },
+    {
+      "id": 294607,
+      "title": "Trinity",
+      "type": "tv",
+      "poster": "/re5XfFGAZHTn0i8kikNlKMQdgLI.jpg",
+      "year": "2026",
+      "overview": "Uma corajosa oficial da Marinha se aproxima do secretário de defesa e descobre um rastro de segredos que pode ligá-lo a uma ameaça global."
+    },
+    {
       "id": 171802,
       "title": "Blade Runner 2099",
       "type": "tv",
-      "poster": "/8Huo5JEmtKV03VTzq50lYVDbD4N.jpg",
+      "poster": "/jb4mcNlY5VRVCpmKh7DA9pr5Y7O.jpg",
       "year": "2026",
       "overview": "Cora, uma fugitiva que se tornou Blade Runner, une forças com Olwen, uma replicante à beira da morte, para caçar um fugitivo numa Los Angeles renascida. Juntas, descobrem uma verdade que ameaça destruir a sua frágil cidade."
-    },
-    {
-      "id": 84773,
-      "title": "O Senhor dos Anéis: Os Anéis de Poder",
-      "type": "tv",
-      "poster": "/8FPCnfOftiLTHg5wnJxVdtlF8EN.jpg",
-      "year": "2022",
-      "overview": "Tendo início em uma época de relativa paz, a série acompanha um grupo de personagens que enfrenta o ressurgimento do mal na Terra-média. Das profundezas escuras das Montanhas de Névoa, das majestosas florestas de Lindon, do belíssimo reino da ilha de Númenor, até os confins do mapa, esses reinos e personagens criarão legados que permanecerão vivos muito além de suas partidas."
-    },
-    {
-      "id": 326247,
-      "title": "Fool Night",
-      "type": "tv",
-      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-      "year": "2026",
-      "overview": "Em um futuro sem sol no qual os humanos viram plantas para produzir oxigênio, um jovem desesperado passa pela transformação e descobre uma conspiração."
     },
     {
       "id": 259909,
@@ -196,12 +204,20 @@
       "overview": "Dexter Morgan acorda do coma e vai para Nova Iorque, determinado a encontrar Harrison e consertar as coisas, mas quando Angel Batista da Miami Metro chega com perguntas, Dexter percebe que seu passado está mais próximo do que nunca."
     },
     {
-      "id": 293607,
-      "title": "100 Dias de Mentiras",
+      "id": 84773,
+      "title": "O Senhor dos Anéis: Os Anéis de Poder",
       "type": "tv",
-      "poster": "/yUdCm0T0Ot6gbf6ti2hnD6oCAPC.jpg",
+      "poster": "/8FPCnfOftiLTHg5wnJxVdtlF8EN.jpg",
+      "year": "2022",
+      "overview": "Tendo início em uma época de relativa paz, a série acompanha um grupo de personagens que enfrenta o ressurgimento do mal na Terra-média. Das profundezas escuras das Montanhas de Névoa, das majestosas florestas de Lindon, do belíssimo reino da ilha de Númenor, até os confins do mapa, esses reinos e personagens criarão legados que permanecerão vivos muito além de suas partidas."
+    },
+    {
+      "id": 288672,
+      "title": "Orgulho e Preconceito",
+      "type": "tv",
+      "poster": "/uKYeTJYLlIzGsk7ajKQ3c5vGPdl.jpg",
       "year": "2026",
-      "overview": "Ambientado nos anos 1930, este romance de época conta a história de uma batedora de carteiras que vira espiã e se infiltra em território inimigo. Mas acaba se apaixonando pelo filho do seu principal alvo."
+      "overview": "As primeiras impressões dão lugar a algo mais profundo entre Elizabeth Bennet e Sr. Darcy nesta adaptação fiel e atual do romance clássico."
     },
     {
       "id": 291507,
@@ -212,12 +228,36 @@
       "overview": "Na noite de Halloween, as garotas de um grupo de dança são tomadas por desejos profanos, visões fantasmagóricas e culpa católica depois que um ritual de iniciação dá errado."
     },
     {
-      "id": 213375,
-      "title": "VisionQuest",
+      "id": 224377,
+      "title": "Harry Potter",
       "type": "tv",
-      "poster": "/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "poster": "/t43BlBqDZFQD4Gs5PYLPG0azTXB.jpg",
       "year": "2026",
-      "overview": "Um Visão repaginado tem se escondido daqueles que buscam usá-lo como arma. Enquanto permanece na clandestinidade, ele consulta as personalidades de IA embutidas em sua programação, incluindo o infame Ultron, para encontrar seu verdadeiro propósito. Essa vida tranquila de autorreflexão chega ao fim quando uma recompensa por sua cabeça o força a fugir ao lado de Thomas Shepard, um garoto misterioso que pode ser a reencarnação de seu filho."
+      "overview": "Esta série explora todos os cantos do mundo mágico, levando as incríveis aventuras de Harry Potter para públicos novos e antigos."
+    },
+    {
+      "id": 85077,
+      "title": "The Chosen: Os Escolhidos",
+      "type": "tv",
+      "poster": "/9lL4etMuaZnqlSzkf0zEm3gbvlR.jpg",
+      "year": "2019",
+      "overview": "Aprofundando-se nas histórias de fundo e no contexto das pessoas e eventos dos evangelhos, a Primeira Temporada do projeto de mídia de maior financiamento coletivo pelo público de todos os tempos apresenta pessoas como Simão Pedro, Nicodemos, Maria Madalena, Mateus e, claro, Jesus de uma forma nunca antes vista em filme."
+    },
+    {
+      "id": 157061,
+      "title": "A Hora do Diabo",
+      "type": "tv",
+      "poster": "/qFHKmswojrg4PmZOAgJ1oqVnrWS.jpg",
+      "year": "2022",
+      "overview": "Lucy acorda exatamente às 3h33 todas as noites. Nada faz sentido na vida dela há muito tempo, mas as respostas estão lá fora, em algum lugar, no fim de uma série de assassinatos brutais."
+    },
+    {
+      "id": 290856,
+      "title": "Marshals: Uma História de Yellowstone",
+      "type": "tv",
+      "poster": "/kqzWUZKQYomcJhXA5mDcaZFTWiG.jpg",
+      "year": "2026",
+      "overview": "Com o Rancho Yellowstone no passado, Kayce Dutton junta-se aos Marshals, combinando suas habilidades como cowboy e SEAL para levar justiça a Montana. Ele e seus companheiros servem como a última linha de defesa na guerra contra a violência na região."
     },
     {
       "id": 247718,
@@ -228,52 +268,28 @@
       "overview": "O poder está em disputa quando duas famílias do crime se chocam numa batalha que ameaça derrubar impérios e arruinar vidas. No meio está Harry Da Souza, um \"resolvedor de problemas\" que sabe bem onde a lealdade está quando as forças opostas colidem."
     },
     {
-      "id": 244447,
-      "title": "Casadas e Caçadoras",
+      "id": 81723,
+      "title": "A Idade Dourada",
       "type": "tv",
-      "poster": "/kHyiBThkYgECTUpZ2g9BsHlonlZ.jpg",
-      "year": "2025",
-      "overview": "Sophie troca a Nova Inglaterra pelo leste do Texas e cai na órbita magnética de uma socialite rica — onde um grupo de donas de casa esconde segredos mortais."
+      "poster": "/9o2AsYUGahwHFrler8NGEwFBiBj.jpg",
+      "year": "2022",
+      "overview": "Após a morte do pai, a jovem Marian Brook se muda para a Nova York de 1882 - uma cidade à beira da modernidade, onde velho e novo se chocam."
     },
     {
-      "id": 103540,
-      "title": "Percy Jackson e os Olimpianos",
+      "id": 302987,
+      "title": "Presente",
       "type": "tv",
-      "poster": "/i30zp0HtZ7FicUn065xrhnYKN90.jpg",
-      "year": "2023",
-      "overview": "Percy Jackson terá uma missão perigosa. Enquanto enfrenta monstros e engana deuses, ele terá uma jornada através dos EUA para devolver o raio-mestre de Zeus e impedir uma guerra iminente. Com a ajuda de seus colegas de missão, Annabeth e Grover, a jornada de Percy o deixará mais próximo das respostas das seguintes perguntas: \"como se encaixar num mundo onde ele se sente deslocado?\" e \"qual será o seu futuro?\"."
-    },
-    {
-      "id": 37854,
-      "title": "One Piece",
-      "type": "tv",
-      "poster": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg",
-      "year": "1999",
-      "overview": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. \"Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!\". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!"
-    },
-    {
-      "id": 279246,
-      "title": "A Imperatriz Se Casou Novamente",
-      "type": "tv",
-      "poster": "/lzS8kJgL5pNlX25iVVjafhvQGBy.jpg",
+      "poster": "/uQumfRf2y0qDaO835E1dMT63St0.jpg",
       "year": "2026",
-      "overview": "A amada imperatriz Navier governa o Império do Oriente ao lado do imperador Sovieshu. Mas, quando Sovieshu se apaixona por uma escrava fugitiva e exige o divórcio, Navier aceita sob uma única condição: receber permissão para se casar com o príncipe rival Heinrey, do Reino do Ocidente."
+      "overview": "Quando um técnico em dificuldades adquire um talento incomum para prever o futuro do beisebol, ele assume a tarefa de levar um time de ensino médio em declínio à vitória."
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
+      "id": 130853,
+      "title": "Bad Monkey",
       "type": "tv",
-      "poster": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "year": "2026",
-      "overview": "Um roubo leva 12 meses para ser planejado, 12 horas para ser executado e um ladrão que não é capturado em até 12 dias nunca mais será. Ao longo de três linhas do tempo eletrizantes, um agente do FBI e um criminoso profissional travam um jogo mortal de gato e rato pela Europa."
-    },
-    {
-      "id": 2190,
-      "title": "South Park",
-      "type": "tv",
-      "poster": "/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg",
-      "year": "1997",
-      "overview": "Série animada que satiriza com muito humor negro a sociedade estadounidense ao apresentar situações bizarras e surreais protagonizadas por Stan, Kyle, Eric e Kenny, as crianças mais travessas de South Park."
+      "poster": "/aUayfOi4dlABgsmBfND0oi2IIDc.jpg",
+      "year": "2024",
+      "overview": "Um investigador que se tornou vigilante sanitário no sul da Flórida é arrastado para um mundo de ganância e corrupção após um turista encontrar um braço decepado durante uma pescaria. E sim, há um macaco."
     },
     {
       "id": 153312,
@@ -284,44 +300,28 @@
       "overview": "Depois de cumprir 25 anos de prisão, Dwight Manfredi é exilado sem cerimônia por seu chefe da máfia para se estabelecer em Oklahoma. Dwight lentamente constrói um novo império criminoso em Tulsa."
     },
     {
-      "id": 290826,
-      "title": "DIG",
+      "id": 213375,
+      "title": "VisionQuest",
       "type": "tv",
-      "poster": "/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "poster": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
       "year": "2026",
-      "overview": "Em uma escavação arqueológica na Grécia, quatro mulheres se encontram unidas por um projeto que pode revelar segredos escondidos há séculos. Cada uma delas enfrenta desafios pessoais que tornam a jornada ainda mais complexa, enquanto a descoberta de um antigo mistério muda completamente os rumos da investigação."
+      "overview": "Um Visão repaginado tem se escondido daqueles que buscam usá-lo como arma. Enquanto permanece na clandestinidade, ele consulta as personalidades de IA embutidas em sua programação, incluindo o infame Ultron, para encontrar seu verdadeiro propósito. Essa vida tranquila de autorreflexão chega ao fim quando uma recompensa por sua cabeça o força a fugir ao lado de Thomas Shepard, um garoto misterioso que pode ser a reencarnação de seu filho."
     },
     {
-      "id": 224377,
-      "title": "Harry Potter",
+      "id": 326247,
+      "title": "Fool Night",
       "type": "tv",
-      "poster": "/t43BlBqDZFQD4Gs5PYLPG0azTXB.jpg",
+      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
       "year": "2026",
-      "overview": "Esta série explora todos os cantos do mundo mágico, levando as incríveis aventuras de Harry Potter para públicos novos e antigos."
+      "overview": "Em um futuro sem sol no qual os humanos viram plantas para produzir oxigênio, um jovem desesperado passa pela transformação e descobre uma conspiração."
     },
     {
-      "id": 316702,
-      "title": "A Mesa Final",
+      "id": 292741,
+      "title": "Noturno",
       "type": "tv",
-      "poster": "/zKe37CgrobSBfBqdiNrWapgeCJX.jpg",
+      "poster": "/lVoPRl5RXH2U7XJUQJnl3z0au89.jpg",
       "year": "2026",
-      "overview": "A Mesa: K-Chef 2026 reúne os maiores chefs da Coreia numa competição pelo título de melhor chef nacional. Chefs como Chris K., ou Kang Han, misterioso e mundialmente renomado, Song-yi, que luta para salvar seu restaurante, Woo-jin, estrelado e perfeccionista, e outros com histórias próprias vão encarar uma feroz batalha culinária, além de encontrar conforto na comida e na companhia uns dos outros."
-    },
-    {
-      "id": 203483,
-      "title": "Rio Sem Retorno",
-      "type": "tv",
-      "poster": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-      "year": "2026",
-      "overview": "No primeiro ano do reinado Hongxi, o imperador envia seu filho e herdeiro, o príncipe Zhu Zhanji (Cheng Yi), a Nanquim para inspecionar a região e preparar uma possível transferência da capital. Assim que chega, o navio do tesouro do príncipe afunda após uma emboscada com explosivos às margens do rio Qinhuai, deixando-o isolado e sem proteção. Ao mesmo tempo, chega a notícia secreta de que o imperador está gravemente doente em Pequim, forçando Zhu Zhanji a percorrer mais de 1.100 quilômetros em apenas 15 dias para receber o édito imperial e garantir o trono"
-    },
-    {
-      "id": 274660,
-      "title": "Melodia de Amor",
-      "type": "tv",
-      "poster": "/pemM3xMPeM0gB2jUPWcdhOQaQKw.jpg",
-      "year": "2026",
-      "overview": "Yue Yangyang, uma musicista lendária que vive sob uma identidade falsa, e Shao Yi, um Espírito Musical infiltrado, são rivais declarados que acabam embarcando juntos em uma jornada para reunir os Espíritos Musicais Sagrados. Enquanto enfrentam rivalidades e desvendam segredos, sua jornada revela as lendárias melodias da partitura divina."
+      "overview": "Quando uma vítima do notório serial killer Jurek Walter reaparece viva inesperadamente, o detetive Jonah Lynn corre contra o tempo para encontrar a única pessoa que ainda está desaparecida, enquanto sua protegida, Saga Bauer, infiltra-se em segredo para obter respostas do próprio assassino."
     }
   ]
 }
